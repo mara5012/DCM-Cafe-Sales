@@ -1,0 +1,27 @@
+DATA QUALITY TRAPS — seminar1_Iorgulan.xlsx (sheet: raw) / seminar1_Iorgulan_raw.csv
+Built from: dirty_cafe_sales (1).csv (80 rows) + Primary Survey fields
+
+1. Column: Transaction ID
+   Trap type: Identifier with leading zeros ('00001'..'00080') stored as text
+   Rows affected: Rows 2–81 (all 80 data rows)
+
+2. Column: Loyalty_Member
+   Trap type: Yes/No column with mixed representations (Yes/No, True/False, true, 0/1, Da/Nu, DA/NU)
+   Rows affected: Rows 2, 3, 4, 5, 6, 7, 8, 9, 12, 15, 19, 24, 28, 35, 42, 50, 61
+
+3. Column: Total Spent
+   Trap type: Numeric column with mixed decimal separators ('.' vs ',')
+   Rows affected: Rows 3, 7, 11, 16, 21, 27, 33, 39, 45, 52, 58, 65, 72, 79
+
+4. Column: Transaction Date
+   Trap type: Date column in two formats (YYYY-MM-DD and DD.MM.YYYY)
+   Rows affected: Rows 4, 8, 13, 18, 25, 31, 37, 44, 51, 59, 67, 74, 80
+
+5. Column: Payment Method
+   Trap type: Missing values written in different ways (empty cell, 'n/a', '-')
+   Rows affected: Rows 5 (empty), 14 (n/a), 22 (-), 36 (n/a), 48 (empty), 62 (-), 75 (n/a)
+
+6. Column: Location
+   Trap type: Category with inconsistent spelling & casing (In-store / in-store / In Store / In-Store / Takeaway / takeaway / Take-away / TAKEAWAY)
+   Rows affected: Rows 2 (In-store), 10 (in-store), 12 (Takeaway), 17 (In Store), 23 (in store), 29 (takeaway), 41 (Take-away), 55 (TAKEAWAY), 70 (In-Store)
+

@@ -1,0 +1,81 @@
+Transaction ID,Item,Quantity,Price Per Unit,Total Spent,Payment Method,Location,Transaction Date,Loyalty_Member,Data_Source
+1,Coffee,2,2.0,4.0,Credit Card,In-store,2023-09-08,Yes,Kaggle POS + Survey
+2,Cake,4,3.0,12,Cash,In-store,2023-05-16,No,Kaggle POS
+3,Cookie,4,1.0,ERROR,Credit Card,In-store,01.01.2026,TRUE,Kaggle POS
+4,Salad,2,5.0,10.0,,UNKNOWN,2023-04-27,FALSE,Kaggle POS
+5,Coffee,2,2.0,4.0,Digital Wallet,In-store,2023-06-11,1,Kaggle POS + Survey
+6,Smoothie,5,4.0,20,Credit Card,,2023-03-31,0,Kaggle POS
+7,UNKNOWN,3,3.0,9.0,ERROR,Takeaway,02.02.2026,Da,Kaggle POS
+8,Sandwich,4,4.0,16.0,Cash,UNKNOWN,2023-10-28,Nu,Kaggle POS
+9,,5,3.0,15.0,,in-store,2023-07-28,Yes,Kaggle POS + Survey
+10,Sandwich,5,4.0,20,,In-store,2023-12-31,No,Kaggle POS
+11,Salad,5,5.0,25.0,Cash,Takeaway,2023-11-07,TRUE,Kaggle POS
+12,Sandwich,2,4.0,8.0,Credit Card,Takeaway,03.03.2026,Yes,Kaggle POS
+13,Sandwich,2,4.0,8.0,n/a,In-store,2023-05-03,Yes,Kaggle POS + Survey
+14,Cookie,5,1.0,5.0,,Takeaway,2023-06-01,DA,Kaggle POS
+15,ERROR,2,1.5,3,,In-store,2023-03-21,No,Kaggle POS
+16,Salad,3,5.0,15.0,Credit Card,In Store,2023-11-15,Yes,Kaggle POS
+17,Sandwich,1,4.0,4.0,,,04.04.2026,No,Kaggle POS + Survey
+18,Juice,2,3.0,6.0,Cash,In-store,2023-02-24,NU,Kaggle POS
+19,Cake,5,3.0,15.0,Cash,ERROR,2023-03-25,No,Kaggle POS
+20,Juice,4,3.0,12,Cash,Takeaway,2023-01-15,Yes,Kaggle POS
+21,Smoothie,ERROR,4.0,20.0,-,In-store,2023-04-04,No,Kaggle POS + Survey
+22,Smoothie,4,4.0,16.0,Credit Card,in store,2023-03-30,Yes,Kaggle POS
+23,Sandwich,3,4.0,12.0,Digital Wallet,Takeaway,2023-12-01,1,Kaggle POS
+24,Sandwich,2,4.0,8.0,,,05.05.2026,No,Kaggle POS
+25,Sandwich,5,4.0,20.0,Cash,In-store,2023-06-03,No,Kaggle POS + Survey
+26,Smoothie,3,4.0,,UNKNOWN,UNKNOWN,2023-12-13,No,Kaggle POS
+27,Cookie,5,1.0,5.0,Credit Card,In-store,2023-04-20,0,Kaggle POS
+28,Juice,4,3.0,12.0,Credit Card,takeaway,2023-04-10,No,Kaggle POS
+29,Smoothie,5,4.0,20.0,Credit Card,,2023-03-11,No,Kaggle POS + Survey
+30,Cake,4,3.0,12.0,Digital Wallet,Takeaway,06.06.2026,No,Kaggle POS
+31,,5,2.0,10.0,Digital Wallet,,2023-06-02,Yes,Kaggle POS
+32,UNKNOWN,2,1.0,ERROR,Credit Card,ERROR,2023-11-06,Yes,Kaggle POS
+33,Smoothie,4,4.0,16.0,,In-store,2023-08-15,No,Kaggle POS + Survey
+34,UNKNOWN,5,1.0,5.0,Cash,,ERROR,FALSE,Kaggle POS
+35,Smoothie,2,4.0,8.0,n/a,Takeaway,2023-10-09,No,Kaggle POS
+36,Sandwich,1,4.0,4.0,Credit Card,UNKNOWN,07.07.2026,Yes,Kaggle POS
+37,UNKNOWN,4,3.0,12.0,,In-store,2023-07-17,No,Kaggle POS + Survey
+38,Salad,2,5.0,10,Credit Card,In-store,2023-04-29,Yes,Kaggle POS
+39,Smoothie,4,4.0,16.0,,Takeaway,2023-06-08,Yes,Kaggle POS
+40,Coffee,4,2.0,8.0,ERROR,Take-away,2023-06-29,Yes,Kaggle POS
+41,Smoothie,3,4.0,12.0,,In-store,2023-04-17,TRUE,Kaggle POS + Survey
+42,Sandwich,4,4.0,16.0,,Takeaway,2023-12-22,Yes,Kaggle POS
+43,Tea,2,1.5,UNKNOWN,,Takeaway,08.08.2026,No,Kaggle POS
+44,Juice,4,3.0,12,,Takeaway,2023-10-02,No,Kaggle POS
+45,Cookie,2,1.0,2.0,,,2023-02-23,No,Kaggle POS + Survey
+46,Salad,3,5.0,15.0,Cash,,2023-03-22,No,Kaggle POS
+47,Juice,4,3.0,12.0,,In-store,2023-11-03,No,Kaggle POS
+48,Juice,5,3.0,15.0,,,2023-03-02,Yes,Kaggle POS
+49,Juice,5,3.0,15.0,Cash,,2023-06-26,Da,Kaggle POS + Survey
+50,Cake,3,3.0,9.0,,ERROR,09.09.2026,No,Kaggle POS
+51,Cake,5,3.0,15,,Takeaway,2023-09-05,Yes,Kaggle POS
+52,Salad,5,5.0,25.0,ERROR,Takeaway,2023-01-08,No,Kaggle POS
+53,UNKNOWN,5,5.0,25.0,Digital Wallet,,2023-03-15,Yes,Kaggle POS + Survey
+54,Smoothie,3,4.0,12.0,Credit Card,TAKEAWAY,2023-11-25,No,Kaggle POS
+55,Smoothie,5,4.0,20.0,Digital Wallet,Takeaway,2023-12-05,Yes,Kaggle POS
+56,Cookie,ERROR,1.0,2.0,Credit Card,Takeaway,2023-03-19,No,Kaggle POS
+57,Cake,5,,15,,Takeaway,2023-06-27,No,Kaggle POS + Survey
+58,Cake,UNKNOWN,3.0,3.0,Digital Wallet,In-store,10.10.2026,Yes,Kaggle POS
+59,Sandwich,4,4.0,16.0,Cash,Takeaway,2023-11-03,Yes,Kaggle POS
+60,Juice,5,3.0,15.0,,In-store,2023-10-07,Nu,Kaggle POS
+61,Salad,1,5.0,5.0,-,,2023-09-30,Yes,Kaggle POS + Survey
+62,,1,3.0,3.0,,In-store,2023-10-09,Yes,Kaggle POS
+63,Sandwich,1,4.0,4.0,Cash,,2023-05-27,Yes,Kaggle POS
+64,UNKNOWN,3,5.0,15,,Takeaway,2023-11-18,Yes,Kaggle POS
+65,Smoothie,4,4.0,16.0,Digital Wallet,,2023-06-01,Yes,Kaggle POS + Survey
+66,Sandwich,3,,,,In-store,11.11.2026,No,Kaggle POS
+67,Juice,,3.0,6.0,Cash,,2023-03-30,No,Kaggle POS
+68,Cookie,1,1.0,1.0,Credit Card,Takeaway,2023-10-03,Yes,Kaggle POS
+69,Salad,2,ERROR,10.0,,In-Store,2023-10-27,No,Kaggle POS + Survey
+70,ERROR,5,3.0,15.0,Digital Wallet,In-store,2023-04-06,No,Kaggle POS
+71,Tea,2,1.5,3,Cash,In-store,2023-03-22,No,Kaggle POS
+72,Cake,2,3.0,6.0,Credit Card,In-store,2023-01-31,No,Kaggle POS
+73,,1,1.0,1.0,Cash,In-store,12.12.2026,Yes,Kaggle POS + Survey
+74,Salad,2,5.0,10.0,n/a,ERROR,2023-06-19,No,Kaggle POS
+75,Smoothie,2,4.0,8.0,Credit Card,ERROR,2023-12-14,Yes,Kaggle POS
+76,Coffee,1,2.0,2.0,Cash,Takeaway,2023-07-16,No,Kaggle POS
+77,Sandwich,4,4.0,16.0,Cash,,2023-02-22,No,Kaggle POS + Survey
+78,Salad,1,5.0,5,,In-store,,No,Kaggle POS
+79,Tea,5,1.5,7.5,Cash,,13.01.2026,Yes,Kaggle POS
+80,Juice,4,3.0,12.0,Cash,In-store,2023-06-15,No,Kaggle POS
