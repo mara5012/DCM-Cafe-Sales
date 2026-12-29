@@ -1,0 +1,19 @@
+{
+  "$schema": "https://frictionlessdata.io/schemas/table-schema.json",
+  "title": "eurostat_weather_2026_merged",
+  "fields": [
+    {"name": "sheet", "type": "string", "unit": "label", "description": "Source Excel worksheet name (COICOP food series)", "source": "eurostat_xlsx", "constraints": {"required": true, "minLength": 1}},
+    {"name": "geo", "type": "string", "unit": "country_label", "description": "Geopolitical reporting entity", "source": "eurostat_xlsx", "constraints": {"required": true, "enum": ["Romania"]}},
+    {"name": "time_period", "type": "string", "unit": "YYYY-MM", "description": "Observation period string from Eurostat", "source": "eurostat_xlsx", "constraints": {"required": true, "pattern": "^\\d{4}-\\d{2}$"}},
+    {"name": "year_month", "type": "string", "unit": "YYYY-MM (UTC)", "description": "Normalized join key", "source": "derived_join_key", "constraints": {"required": true, "pattern": "^2026-(0[1-9]|1[0-2])$"}},
+    {"name": "value", "type": "number", "unit": "index_points", "description": "Eurostat price index observation (NaN when missing)", "source": "eurostat_xlsx", "constraints": {"minimum": 0, "maximum": 500}},
+    {"name": "raw_value", "type": "string", "unit": "raw_token", "description": "Original cell text before numeric parsing", "source": "eurostat_xlsx", "constraints": {"required": true}},
+    {"name": "obs_flag", "type": "string", "unit": "code", "description": "Eurostat observation/missing flag", "source": "eurostat_xlsx", "constraints": {"enum": [null, "missing_colon", "i", "p", "e", "b", "u", "d", "s"]}},
+    {"name": "is_missing", "type": "boolean", "unit": "bool", "description": "True if numeric value is missing", "source": "derived_rule", "constraints": {"required": true}},
+    {"name": "temp_mean_c", "type": "number", "unit": "degC", "description": "Monthly mean of daily mean 2m air temperature", "source": "open_meteo_archive_api", "constraints": {"minimum": -60, "maximum": 60}},
+    {"name": "temp_min_c", "type": "number", "unit": "degC", "description": "Monthly minimum daily mean temperature", "source": "open_meteo_archive_api", "constraints": {"minimum": -60, "maximum": 60}},
+    {"name": "temp_max_c", "type": "number", "unit": "degC", "description": "Monthly maximum daily mean temperature", "source": "open_meteo_archive_api", "constraints": {"minimum": -60, "maximum": 60}},
+    {"name": "precip_sum_mm", "type": "number", "unit": "mm", "description": "Monthly sum of daily precipitation", "source": "open_meteo_archive_api", "constraints": {"minimum": 0, "maximum": 2000}},
+    {"name": "weather_days", "type": "integer", "unit": "days", "description": "Count of weather days aggregated in month", "source": "open_meteo_archive_api", "constraints": {"minimum": 1, "maximum": 31}}
+  ]
+}
